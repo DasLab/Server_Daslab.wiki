@@ -6,7 +6,7 @@ Follow these steps to onboard a new Member / Rotation Student / Visitor:
 * Add to https://github.com/DasLab/ GitHub organization as **Owner** if needed.
 * Add to das-lab Google Groups and Group Calendar, using either Stanford email or personal Gmail.
 
-Similary, when a member leaves, please remeber to:
+Similarly, when a member leaves, please remeber to:
 
 * Revoke his/her Slack access by disabling member in the team.
 * Move his/her sunet_id to ALUMNI group in `config/group.conf`.
