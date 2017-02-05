@@ -65,6 +65,23 @@ Handles group analytics of servers/services data requests.
 
 | Function | Description |
 | --- | --- |
+| cache_aws(), dash_aws() | Saves to or loads from `cache/` for AWS CloudWatch data. Mechanism is similar to aws_stats() in `src/console.py`. Query format: |
+| | `qs` | Query string; accepts init (GET list of all EC2, ELB, and EBS and their basic information), lat (latency, ELB only), req (request, ELB only), net (network I/O, EC2 only), cpu (cpu credit, EC2 only), and disk (disk I/O, EBS only). |
+| | `id` | Instance ID. Used for `qs!=init`. |
+| | `tp` | Instance type. Used for `qs!=init`. Accepts ec2, elb, or ebs. |
+| cache_ga(), dash_ga() | Saves to or loads from `cache/` for Google Analytics data. Mechanism is similar to ga_stats() in `src/console.py`. Makes 3 attempts if connection fails. Query format: |
+| | `qs` | Query string; accepts init (GET list of all Google Analytics tracker IDs and their basic information), sessions, and percentNewSessions. |
+| | `id` | Instance ID. Used for `qs!=init`. |
+| cache_git(), dash_git() | Saves to or loads from `cache/` for GitHub data. Mechanism is similar to git_stats() in `src/console.py`. Makes 3 attempts if connection fails. Query format: |
+| | `qs` | Query string; accepts init (GET list of all GitHub repositories and their table of contributors), num (repository statistics, e.g. number of branches), c (commits calendar), and ad (addition/deletion timeline). |
+| | `repo` | Repository name. Used for `qs!=init`. Contains name only, excluding organization. |
+| | `org` | Organization name. Used for `qs!=init`. |
+| cache_slack(), dash_slack() | Saves to or loads from `cache/` for Slack data. Uses Slacker. Query format:
+| | `qs` | Query string; accepts users (list of members and basic information), home (list of members presence status), channels, and files. |
+| cache_dropbox(), dash_dropbox() | Saves to or loads from `cache/` for Dropbox data. Uses dropbox client. Query format: |
+| | `qs` | Query string; accepts sizes (account quota and usage), folders (list of folders sizes and shares), and history (recent activity plot). |
+| cache_schedule(), dash_schedule(), cache_duty(), dash_duty() | Saves to or loads from `cache/` for Schedule Spreadsheet and Duty Spreadsheet from Google Drive. Parses the data into JSON format. Makes 3 attempts if connection fails. Checks _[THIS WEEK]_ in the CSV file to locate the row of current week. |
+| cache_cal(), dash_cal() | Saves to or loads from `cache/` for Group Calendar. Uses iCalendar to parse the ICS file into JSON format and colors events by type. Makes 3 attempts if connection fails. |
 | dash_ssl() | Uses `openssl` to retrieve server SSL Certificate expiration date. |
 
 > ### `src/env.py`
