@@ -1,6 +1,6 @@
 > Member class
 
-* For new members, fill in his/her basic information (name, department, year, etc.).
+* For new members, fill in his/her basic information (name, department, year, _etc._).
 * Make sure the sunet_id is filled, otherwise the Bot cannot recognize for matches. Birthday information is only used for Slack celebration messages.
 * Please also include phone number and email address (use non-Stanford email since sunet_id tells Stanford email already). These are displayed only on /group/contact/ page.
 * Please also include a portrait (120 x 160 pixels) and CAP profile link.
@@ -13,7 +13,7 @@
 
 > Publication class
 
-* Follow the convention for title, author, journal, etc..
+* Follow the convention for title, author, journal, _etc._
 * The display_time is used to sort papers within the same year. Uncheck is_visible for entries that to hide from public site.
 * Check is_feature for papers with accentuation. Also upload an image for display.
 
