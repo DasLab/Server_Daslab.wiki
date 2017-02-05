@@ -95,7 +95,7 @@ Handles MySQL database table schema and in-page form models.
 
 > ### `src/settings.py`
 
-Handles basic app settings (defined by Django). See [here](https://docs.djangoproject.com/en/1.9/ref/settings/).** Loading order is to avoid import loop.**
+Handles basic app settings (defined by Django). See [here](https://docs.djangoproject.com/en/1.9/ref/settings/). **Loading order is to avoid import loop.**
 
 * `X_FRAME_OPTIONS` is not set to `DENY` due to /admin/dir/ uses `<iframe>` of /admin/browse/.
 
