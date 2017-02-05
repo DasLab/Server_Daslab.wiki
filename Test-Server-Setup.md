@@ -3,7 +3,7 @@ The following setup does not use Apache, thus not including Kerberos or WebAuth.
 * Follow `README.md` to install dependencies.
 * Clone the repository from https://github.com/DasLab/Server_DasLab.git.
 * Run `util_prep_dir.sh` to create necessary folders (empty).
-* Copy backup files either from AWS instance or from daslab Google Drive. Then run `python manage.py restore` to unpack static files and overwrite MySQL database tables. You may need to manually create a daslab table in MySQL first if not exists.
+* Copy backup files either from AWS instance or from `daslab` Google Drive. Then run `python manage.py restore` to unpack static files and overwrite MySQL database tables. You may need to manually create a daslab table in MySQL first if not exists.
 * Use `config/*.conf` files from the backup. Remember to edit `config/t47_dev.py` to set IS_DEVEL to true (turns on DEBUG mode).
 * Start the test server with `python manage.py runserver`, and it should be listening at localhost:8000/. You may need to start MySQL service first, by `mysql.server start`.
 
