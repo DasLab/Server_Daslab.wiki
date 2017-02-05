@@ -9,7 +9,10 @@
 
 > **Admin Responsibility**
 
+* [Meeting Schedule](Meeting-Schedules/)
+* [Member Management](Member-Management/)
 * [External Site](Maintaining-Public-Site/)
+* [Internal Duty](Maintaining-Group-Site/)
 * [Bot Configuration](Bot-Configuration/)
 * [Server Maintenance](Server-Monitoring/)
 
