@@ -43,7 +43,7 @@ The server handles backup weekly. Settings can be configured at /admin/backup/.
 Every week, it runs:
 
 * Zip up static files, MySQL, Apache, and local `config/` files.
-* Upload most recent backup onto daslab Google Drive.
+* Upload most recent backup onto `daslab` Google Drive.
 * Clean up obsolete backup files in Google Drive.
 
 #### Error Report
