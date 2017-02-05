@@ -1,4 +1,4 @@
-The SSL Certificate are applied or renewed at [University IT](https://uit.stanford.edu/service/ssl). A copy of it is in the inbox of daslab Gmail account. They are stored at `/home/ubuntu/.ssl_cert/` on the server.
+The SSL Certificate are applied or renewed at [University IT](https://uit.stanford.edu/service/ssl). A copy of it is in the inbox of `daslab` Gmail account. They are stored at `/home/ubuntu/.ssl_cert/` on the server.
 
 * The final version used by `aws iam` is `daslab_stanford_edu.key` (Private Key), `daslab_stanford_edu.crt` (Public Key), and `daslab_stanford_edu.ca-bundle` (Chain Certificates). Details of Apache settings is at `/etc/apache2/sites-enabled/000-default.conf`.
 * The **Private Key** is self-signed. The original file is at `/home/ubuntu/.ssl_cert/cert_self_sign/daslab_self_sign.key`.
