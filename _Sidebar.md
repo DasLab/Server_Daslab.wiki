@@ -43,7 +43,6 @@
 * [Directories](Python-Directories/)
 * [`media/`](Python-Media/)
 * [`src/`](Python-Src/)
-* [`src/wrapper_?d.py`](Python-Wrapper/)
 * [Management Commands](Python-Management-Commands/)
 
 > **[Javascript](Javascript/)**
