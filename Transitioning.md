@@ -10,7 +10,7 @@ You need to restart Apache for changes to take effect. Simply run `a2rs` from co
 
 You will also need to:
 
-* Make yourself Owner of das-lab Google Groups.
+* Make yourself Owner of `das-lab` Google Groups.
 * Make yourself Owner of https://github.com/DasLab/ GitHub organization.
-* Make yourself Admin of das-lab Slack team. You may ask the previous admin or `@rhiju` to grant these permissions to you.
-* Log in to daslab Gmail account, and change email forwarding (AWS billing and alert) options to you.
+* Make yourself Admin of `das-lab` Slack team. You may ask the previous admin or `@rhiju` to grant these permissions to you.
+* Log in to `daslab` Gmail account, and change email forwarding (AWS billing and alert) options to you.
