@@ -31,7 +31,7 @@ The following Django commands are available. Run them with `dj_man`, or in full-
 | `bday` | Checks if anyone's birthday is today and sends out wishes in Slack. |
 | `cache`| Caches analytics data into `cache/`. Accepts an interval argument for category, choose from: 3, 15, or 30. |
 | `duty` | Checks if any duty reminders should be sent out today. Accepts an interval argument for category, choose from: week, month, or quarter. |
-| `gdrive` | Uploads most recent backup onto daslab Google Drive and cleans up obsolete backup files. |
+| `gdrive` | Uploads most recent backup onto `daslab` Google Drive and cleans up obsolete backup files. |
 | `meeting` | Sets up Flash Slides and sends out Group Meeting Reminder. |
 | `report` | Sends cron error report to admin if not IS_SLACK. Also compresses cron log and cleans up old Slack Messages. |
 | `restore` | Restores static files, MySQL, Apache, and local `config/` files from local `backup/` files. |
