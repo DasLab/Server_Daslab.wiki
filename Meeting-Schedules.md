@@ -11,6 +11,6 @@
 * First investigate the error. If the Schedule Spreadsheet is not up-to-date, fix it. Then `ssh` into the server, and rerun `python manage.py meeting` inside folder `Server_DasLab`.
 
 * Create a new Google Presentation with aspect ratio _4:3_. Edit the title in format of "Flash Slides: mmm dd, yyyy".
-* Share the link to the entire Google Groups. And transfer ownership to daslab Gmail account.
+* Share the link to the entire Google Groups. And transfer ownership to `daslab` Gmail account.
 * Add a new entry of Flash Slides to the database through /admin/src/flashslide/.
 * Post the link and meeting reminder (manually) in Slack #general channel.
